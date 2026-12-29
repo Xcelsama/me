@@ -3,5 +3,5 @@
   <path d="M56 61 L144 146" fill="none" stroke="#e6ecf5" stroke-width="21" stroke-linecap="round"/>
   <path d="M144 56 L56 146" fill="none" stroke="#07090f" stroke-width="30" stroke-linecap="round"/>
   <path d="M144 56 L56 146" fill="none" stroke="#e6ecf5" stroke-width="21" stroke-linecap="round"/>
-  <circle cx="100" cy="52" r="11" fill="#e6ecf5"/>
+  <circle cx="100" cy="52" r="11" fill="#5284ff"/>
 </svg>
