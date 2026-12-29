@@ -1,61 +1,50 @@
-// screenshots.mjs
-// Takes a 1280x720 screenshot of each live project, using Chrome in "headless"
-// mode (that means Chrome runs with no window, just doing the job).
-//
-// How to run it, from the project folder (the one with index.html):
-//     node tools/screenshots.mjs
-//
-// Needs Google Chrome installed and an internet connection.
-// No npm install needed: it only uses tools that come with Node.
+// Optional development helper. Run from the repository root with Node and Playwright.
+// Captures go to a scratch directory so a failed deployment never replaces a good shot.
+import { chromium } from "playwright";
+import { mkdir } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 
-import { execFile } from "node:child_process";
-import { existsSync, mkdirSync } from "node:fs";
-import { resolve } from "node:path";
-import { promisify } from "node:util";
-
-// execFile starts another program. promisify lets us use it with "await",
-// which means "wait here until it has finished".
-const run = promisify(execFile);
-
-// Places Chrome usually lives on Windows. The first one that exists is used.
-const CHROME_PATHS = [
-  "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
-  "C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe",
-  `${process.env.LOCALAPPDATA}\\Google\\Chrome\\Application\\chrome.exe`,
+const out = join(tmpdir(), "xcelsama-screenshots");
+await mkdir(out, { recursive: true });
+const browser = await chromium.launch({
+  executablePath: process.env.CHROME_PATH || undefined,
+});
+const shots = [
+  ["atlas", "https://3datlas.online/", "Absolute Anatomy"],
+  ["ckf", "https://ckf-farina-swallow.vercel.app/", "CHITU-KA FOODS"],
+  ["gallery", "https://excels-gallery.vercel.app/gallery", "Gallery"],
+  ["mypai", "https://mypai-web.vercel.app/", "mypai"],
+  ["open", "https://any-file-opener-ten.vercel.app/", "AnyFile"],
 ];
-const chrome = CHROME_PATHS.find((path) => existsSync(path));
-
-if (!chrome) {
-  console.error("Chrome not found. Add its path to CHROME_PATHS at the top of this file.");
-  process.exit(1);
-}
-
-// One line per screenshot: the file name to save, and the page to capture.
-// To add a project, copy a line and change both values.
-const SHOTS = [
-  { file: "anyfile.png", url: "https://any-file-opener-ten.vercel.app/" },
-  { file: "anatomy.png", url: "https://absolutee-anatomyy.vercel.app/" },
-  { file: "gallery.png", url: "https://excels-gallery.vercel.app/gallery" },
-];
-
-mkdirSync("images/shots", { recursive: true });
-
-for (const shot of SHOTS) {
-  console.log("Taking", shot.file, "...");
-  try {
-    await run(chrome, [
-      "--headless=new",
-      "--disable-gpu",
-      "--hide-scrollbars",
-      "--window-size=1280,720",
-      "--virtual-time-budget=10000", // let the page run for about 10 seconds so it finishes loading
-      `--screenshot=${resolve("images/shots", shot.file)}`,
-      shot.url,
-    ]);
-    console.log("  saved images/shots/" + shot.file);
-  } catch (error) {
-    console.log("  failed:", error.message);
+try {
+  for (const [name, url, title] of shots) {
+    const page = await browser.newPage({
+      viewport: name === "open" ? { width: 1200, height: 800 } : { width: 1280, height: 870 },
+      reducedMotion: "reduce",
+    });
+    try {
+      const result = await page.goto(url, { waitUntil: "domcontentloaded" });
+      if (!result?.ok() || !(await page.title()).includes(title)) {
+        throw new Error("Unexpected page or failed request");
+      }
+      if (name === "open") {
+        const file = fileURLToPath(new URL("../images/edits/landscape-edit.webp", import.meta.url));
+        await page.locator('input[type="file"]').first().setInputFiles(file);
+        await page.getByText("landscape-edit.webp", { exact: true }).first().waitFor();
+      }
+      await page.evaluate(() => document.fonts.ready);
+      await page.waitForTimeout(2800);
+      await page.screenshot({ path: join(out, name + ".png") });
+    } catch (error) {
+      console.warn(name, error.message);
+      process.exitCode = 1;
+    } finally {
+      await page.close();
+    }
   }
+} finally {
+  await browser.close();
 }
-
-console.log("Done. Refresh the site to see the screenshots.");
+console.log("Review captures in", out);

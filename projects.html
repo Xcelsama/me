@@ -1,310 +1,1177 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Projects by Excel Amadi, full-stack web developer: browser-based tools, web apps and designs.">
-    <meta name="theme-color" content="#07090f">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Projects | Excel Amadi">
-    <meta property="og:description" content="Projects by Excel Amadi, full-stack web developer: browser-based tools, web apps and designs.">
-    <meta property="og:url" content="https://xcelsama.is-a.dev/projects.html">
-    <meta property="og:image" content="https://xcelsama.is-a.dev/images/og.jpg">
-    <meta property="og:image:alt" content="Excel Amadi, graphic designer and full-stack developer">
-    <meta name="twitter:card" content="summary_large_image">
-    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<!doctype html>
+<html lang="en-NG">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Projects | Excel Amadi</title>
-</head>
-<body>
-
-    <!-- Loading screen: the X draws itself, then js/loader.js fades it out -->
-    <div id="loader" role="status" aria-label="Loading">
-        <svg class="loader__mark" viewBox="0 0 200 200" aria-hidden="true">
-            <path class="loader__bar loader__bar--a" pathLength="1" d="M56 61 L144 146"/>
-            <path class="loader__cut" pathLength="1" d="M144 56 L56 146"/>
-            <path class="loader__bar loader__bar--b" pathLength="1" d="M144 56 L56 146"/>
-            <circle class="loader__dot" cx="100" cy="52" r="11"/>
-        </svg>
-    </div>
-    <noscript><style>#loader{display:none}</style></noscript>
-    <script src="js/loader.js"></script>
-
-    <a class="skip-link" href="#main">Skip to content</a>
-
-    <header class="site-header">
-        <nav class="site-nav" aria-label="Main navigation">
-            <a class="site-nav__logo" href="index.html" aria-label="Home">
-    <svg viewBox="0 0 200 200" width="32" height="32" aria-hidden="true">
-        <path d="M56 61 L144 146" fill="none" stroke="currentColor" stroke-width="21" stroke-linecap="round"/>
-        <path d="M144 56 L56 146" fill="none" stroke="var(--bg)" stroke-width="30" stroke-linecap="round"/>
-        <path d="M144 56 L56 146" fill="none" stroke="currentColor" stroke-width="21" stroke-linecap="round"/>
-        <circle cx="100" cy="52" r="11" fill="currentColor"/>
-    </svg>
-</a>
-            <ul class="site-nav__list">
-                <li><a href="index.html#about">About</a></li>
-                <li><a href="index.html#skills">Skills</a></li>
-                <li><a href="projects.html" aria-current="page">Projects</a></li>
-                <li><a href="creative.html">Creative</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main id="main">
-        <section id="projects" class="projects">
-            <div class="container">
-
-                <!-- Heading block -->
-                <p class="section-label">03. Projects</p>
-                <h1 class="projects__title">Things I’ve Built</h1>
-                <p class="projects__text">
-                    Web apps, tools and designs, from file utilities that run entirely in the browser
-                    to sites built for real people. Projects with a live site link straight to it. Private code stays private, so some have no GitHub link.
-                </p>
-
-                <!-- Big projects: copy one <article> block to add another -->
-                <h2 class="projects__more-title projects__more-title--first">Flagship projects</h2>
-                <div class="project-grid project-grid--flagship">
-                    <article class="project-card">
-                        <h2 class="project-card__title">AnyFile Viewer</h2>
-                        <p class="project-card__kind">Flagship. Web app, PWA and Android APK</p>
-                        <p class="project-card__text">Open, preview and edit files entirely on your device. No uploads, no backend, no account. MIT licensed, with a download page for the Android APK.</p>
-                        <ul class="project-card__tags" aria-label="Technologies">
-                            <li class="tag">Next.js 14</li>
-                            <li class="tag">CodeMirror</li>
-                            <li class="tag">PWA</li>
-                            <li class="tag">Capacitor</li>
-                        </ul>
-                        <ul class="project-card__links">
-                            <li><a class="project-link project-link--live" href="https://any-file-opener-ten.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="AnyFile Viewer live site (opens in a new tab)">Live site</a></li>
-                            <li><a class="project-link" href="https://github.com/Xcelsama/Any-file-opener" target="_blank" rel="noopener noreferrer" aria-label="AnyFile Viewer on GitHub (opens in a new tab)">GitHub</a></li>
-                        </ul>
-                    </article>
-                    <article class="project-card">
-                        <h2 class="project-card__title">AnyFile Compressor</h2>
-                        <p class="project-card__kind">Flagship. Runs fully in the browser</p>
-                        <p class="project-card__text">Compress and convert images, PDFs, DOCX, audio and video without uploading anything. Everything happens on your own device.</p>
-                        <ul class="project-card__tags" aria-label="Technologies">
-                            <li class="tag">Next.js</li>
-                            <li class="tag">WebAssembly codecs</li>
-                            <li class="tag">pdf-lib</li>
-                            <li class="tag">ffmpeg.wasm</li>
-                        </ul>
-                        <ul class="project-card__links">
-                            <li><a class="project-link" href="https://github.com/Xcelsama/anyfile-compressor" target="_blank" rel="noopener noreferrer" aria-label="AnyFile Compressor on GitHub (opens in a new tab)">GitHub</a></li>
-                        </ul>
-                    </article>
-                    <article class="project-card">
-                        <h2 class="project-card__title">mypai</h2>
-                        <p class="project-card__kind">Flagship. Open source study assistant on WhatsApp</p>
-                        <p class="project-card__text">A study partner that lives inside WhatsApp: tasks and reminders, a class timetable, spaced-repetition flashcards, quizzes and an AI tutor, with no new app to install. Students can host it for free, every command is a single file, and it ships with 111 tests under the GPL-3.0 licence.</p>
-                        <ul class="project-card__tags" aria-label="Technologies">
-                            <li class="tag">Node.js</li>
-                            <li class="tag">Baileys</li>
-                            <li class="tag">AI tutor</li>
-                            <li class="tag">Open source</li>
-                        </ul>
-                        <ul class="project-card__links">
-                            <li><a class="project-link project-link--live" href="https://mypai-web.vercel.app/#free" target="_blank" rel="noopener noreferrer" aria-label="mypai live site (opens in a new tab)">Live site</a></li>
-                            <li><a class="project-link" href="https://github.com/Xcelsama/mypai-public" target="_blank" rel="noopener noreferrer" aria-label="mypai on GitHub (opens in a new tab)">GitHub</a></li>
-                        </ul>
-                    </article>
-                    <article class="project-card">
-                        <h2 class="project-card__title">Absolute Anatomy</h2>
-                        <p class="project-card__kind">Flagship. In progress</p>
-                        <p class="project-card__text">A free interactive 3D atlas of the human body with an article library, quizzes, flashcards and study tools. Built while studying Anatomy. Everything a visitor saves stays in their own browser, and a content-check script validates every article, quiz and deck.</p>
-                        <ul class="project-card__tags" aria-label="Technologies">
-                            <li class="tag">Next.js</li>
-                            <li class="tag">TypeScript</li>
-                            <li class="tag">three.js</li>
-                        </ul>
-                        <ul class="project-card__links">
-                            <li><a class="project-link project-link--live" href="https://absolutee-anatomyy.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Absolute Anatomy live site (opens in a new tab)">Live site</a></li>
-                        </ul>
-                    </article>
-                    <article class="project-card">
-                        <h2 class="project-card__title">Excel’s Gallery</h2>
-                        <p class="project-card__kind">Flagship. Design and code together</p>
-                        <p class="project-card__text">A before-and-after gallery for my Lightroom Mobile edits, with Story posts, music and a hidden admin studio secured by Supabase Auth and Row Level Security.</p>
-                        <ul class="project-card__tags" aria-label="Technologies">
-                            <li class="tag">Next.js</li>
-                            <li class="tag">Supabase</li>
-                            <li class="tag">Row Level Security</li>
-                            <li class="tag">sharp</li>
-                        </ul>
-                        <ul class="project-card__links">
-                            <li><a class="project-link project-link--live" href="https://excels-gallery.vercel.app/gallery" target="_blank" rel="noopener noreferrer" aria-label="Excel’s Gallery live site (opens in a new tab)">Live site</a></li>
-                            <li><a class="project-link" href="https://github.com/Xcelsama/excels-gallery" target="_blank" rel="noopener noreferrer" aria-label="Excel’s Gallery on GitHub (opens in a new tab)">GitHub</a></li>
-                        </ul>
-                    </article>
-                    <article class="project-card">
-                        <img class="thumb" src="images/shots/nexora.jpg" alt="Nexora home page with a search bar and an example itinerary" width="1280" height="720" loading="lazy">
-                        <h2 class="project-card__title">Nexora</h2>
-                        <p class="project-card__kind">Flagship. Team product, I lead the frontend</p>
-                        <p class="project-card__text">A booking and lifestyle platform for high-spending clients, built by a small team. I lead the frontend and built the shared design system.</p>
-                        <ul class="project-card__tags" aria-label="Technologies">
-                            <li class="tag">HTML</li>
-                            <li class="tag">CSS</li>
-                            <li class="tag">Design system</li>
-                            <li class="tag">Cloudflare Workers</li>
-                        </ul>
-                        <ul class="project-card__links">
-                            <li><a class="project-link project-link--live" href="https://nexora-expanded-version.ogundejiemmanuel18.workers.dev/" target="_blank" rel="noopener noreferrer" aria-label="Nexora live site (opens in a new tab)">Live site</a></li>
-                            <li><a class="project-link" href="https://github.com/Xcelsama/NEXORA-UI-UX" target="_blank" rel="noopener noreferrer" aria-label="Nexora UI/UX on GitHub (opens in a new tab)">GitHub</a></li>
-                        </ul>
-                    </article>
-                    <article class="project-card">
-                        <h2 class="project-card__title">Naija Vox</h2>
-                        <p class="project-card__kind">Flagship. Runs fully in the browser</p>
-                        <p class="project-card__text">A Nigerian text-to-speech studio with six Nigerian-accent voices that read English, Pidgin, Yoruba, Igbo and Hausa. It supports tags like [softly] and [pause:500ms], sound effects, and exports to WAV, MP3, SRT and WebM. No server and no API key.</p>
-                        <ul class="project-card__tags" aria-label="Technologies">
-                            <li class="tag">JavaScript</li>
-                            <li class="tag">Web Speech</li>
-                            <li class="tag">Audio export</li>
-                        </ul>
-                        <ul class="project-card__links">
-                            <li><a class="project-link project-link--live" href="https://naija-vox.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Naija Vox live site (opens in a new tab)">Live site</a></li>
-                        </ul>
-                    </article>
-                    <article class="project-card">
-                        <h2 class="project-card__title">SFX Vault</h2>
-                        <p class="project-card__kind">Flagship. Built for my own video editing</p>
-                        <p class="project-card__text">A password-protected sound-effects library I built because I need sound effects for editing. It searches my own sounds and Freesound together, with preview and download.</p>
-                        <ul class="project-card__tags" aria-label="Technologies">
-                            <li class="tag">Next.js</li>
-                            <li class="tag">Freesound API</li>
-                        </ul>
-                        <ul class="project-card__links">
-                            <li><a class="project-link project-link--live" href="https://soundvault-beta-six.vercel.app/login" target="_blank" rel="noopener noreferrer" aria-label="SFX Vault live site (opens in a new tab)">Live site</a></li>
-                        </ul>
-                    </article>
-                    <article class="project-card">
-                        <h2 class="project-card__title">Lens OCR</h2>
-                        <p class="project-card__kind">Flagship. Image to text, in the browser</p>
-                        <p class="project-card__text">Pulls the text out of images right in the browser. Drop in up to 20 images and get one .txt file back, with nothing to install and no account.</p>
-                        <ul class="project-card__tags" aria-label="Technologies">
-                            <li class="tag">Next.js</li>
-                            <li class="tag">Tailwind CSS</li>
-                            <li class="tag">Tesseract.js</li>
-                        </ul>
-                        <ul class="project-card__links">
-                            <li><a class="project-link" href="https://github.com/Xcelsama/lens-ocr" target="_blank" rel="noopener noreferrer" aria-label="Lens OCR on GitHub (opens in a new tab)">GitHub</a></li>
-                        </ul>
-                    </article>
-                    <article class="project-card">
-                        <h2 class="project-card__title">Chitu-Ka Foods Website</h2>
-                        <p class="project-card__kind">Flagship. Client project, live business site</p>
-                        <p class="project-card__text">A website I built for a client, Chitu-Ka Foods, a Nigerian brand making fibre-enriched Farina Swallow. It presents the products and prices, the NAFDAC and SON certification, serving ideas and FAQs, and takes orders through WhatsApp.</p>
-                        <ul class="project-card__tags" aria-label="Technologies">
-                            <li class="tag">Next.js</li>
-                            <li class="tag">WhatsApp ordering</li>
-                        </ul>
-                        <ul class="project-card__links">
-                            <li><a class="project-link project-link--live" href="https://ckf-farina-swallow.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Chitu-Ka Foods website live site (opens in a new tab)">Live site</a></li>
-                        </ul>
-                    </article>
-                    <article class="project-card">
-                        <h2 class="project-card__title">WhatsApp Broadcast Panel</h2>
-                        <p class="project-card__kind">Flagship. Built for a business</p>
-                        <p class="project-card__text">A local-first customer messaging panel for Chitu-Ka Foods. It never sends unless a human triggers it, and it always starts stopped.</p>
-                        <ul class="project-card__tags" aria-label="Technologies">
-                            <li class="tag">Node.js</li>
-                            <li class="tag">Express</li>
-                        </ul>
-                        <ul class="project-card__links">
-                            <li><a class="project-link" href="https://github.com/Xcelsama/whatsapp-broadcast-panel" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Broadcast Panel on GitHub (opens in a new tab)">GitHub</a></li>
-                        </ul>
-                    </article>
-                    <article class="project-card">
-                        <h2 class="project-card__title">Dock</h2>
-                        <p class="project-card__kind">Flagship. Cross-device transfer</p>
-                        <p class="project-card__text">Move files and text between your own devices: drop it in on your phone, pick it up on your PC. Items sync live and expire on their own unless you Save or Pin them.</p>
-                        <ul class="project-card__tags" aria-label="Technologies">
-                            <li class="tag">Next.js</li>
-                            <li class="tag">Upstash Redis</li>
-                            <li class="tag">Supabase</li>
-                        </ul>
-                        <ul class="project-card__links">
-                            <li><a class="project-link" href="https://github.com/Xcelsama/dock" target="_blank" rel="noopener noreferrer" aria-label="Dock on GitHub (opens in a new tab)">GitHub</a></li>
-                        </ul>
-                    </article>
-                </div>
-
-                <!-- Smaller projects: copy one <li> to add another -->
-                <h2 class="projects__more-title">Smaller projects and experiments</h2>
-                <ul class="project-list">
-                    <li class="project-row">
-                        <h3 class="project-row__name">Papa 64</h3>
-                        <div class="project-row__body">
-                            <p class="project-row__text">A birthday tribute site for Pastor David Ibiyeomie’s 64th: story chapters, a Moments gallery with a lightbox and a timed thank-you phase.</p>
-                            <p class="project-row__stack">HTML, CSS, JavaScript</p>
-                        </div>
-                        <div class="project-row__links"><a class="project-link project-link--live" href="https://papa-64.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Papa 64 live site (opens in a new tab)">Live site</a></div>
-                    </li>
-                    <li class="project-row">
-                        <h3 class="project-row__name">Nexora Waitlist</h3>
-                        <div class="project-row__body">
-                            <p class="project-row__text">A one-page waitlist that saves a visitor’s email and phone to Supabase, in the Nexora brand, with a share card for WhatsApp.</p>
-                            <p class="project-row__stack">HTML, CSS, JavaScript, Supabase</p>
-                        </div>
-                        <div class="project-row__links"><a class="project-link project-link--live" href="https://nexora-waitlistt.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Nexora Waitlist live site (opens in a new tab)">Live site</a></div>
-                    </li>
-                    <li class="project-row">
-                        <h3 class="project-row__name">Bug Tackler</h3>
-                        <div class="project-row__body">
-                            <p class="project-row__text">Hackathon kit for Flip the Switch: a free model triages a bug with scripts, a stronger model and a human fix it, and a script restores the originals if tests still fail.</p>
-                            <p class="project-row__stack">Node.js scripts</p>
-                        </div>
-                        <div class="project-row__links"><a class="project-link" href="https://github.com/Xcelsama/Bug-Tackler" target="_blank" rel="noopener noreferrer" aria-label="Bug Tackler on GitHub (opens in a new tab)">GitHub</a></div>
-                    </li>
-                    <li class="project-row">
-                        <h3 class="project-row__name">DevTok</h3>
-                        <div class="project-row__body">
-                            <p class="project-row__text">A TikTok-style feed of 334 front-end dev posts, 12 a day, with a daily streak, saves and PWA install.</p>
-                            <p class="project-row__stack">Next.js, React, localStorage</p>
-                        </div>
-                        <div class="project-row__links"><a class="project-link" href="https://github.com/Xcelsama/devtok" target="_blank" rel="noopener noreferrer" aria-label="DevTok on GitHub (opens in a new tab)">GitHub</a></div>
-                    </li>
-                    <li class="project-row">
-                        <h3 class="project-row__name">Photo Drop</h3>
-                        <div class="project-row__body">
-                            <p class="project-row__text">Upload and download full-quality photos by link, with no login and no compression.</p>
-                            <p class="project-row__stack">Next.js, Supabase</p>
-                        </div>
-                        <div class="project-row__links"><a class="project-link" href="https://github.com/Xcelsama/photo-drop" target="_blank" rel="noopener noreferrer" aria-label="Photo Drop on GitHub (opens in a new tab)">GitHub</a></div>
-                    </li>
-                    <li class="project-row">
-                        <h3 class="project-row__name">Timer</h3>
-                        <div class="project-row__body">
-                            <p class="project-row__text">A simple fullscreen countdown timer that runs into pulsing red overtime.</p>
-                            <p class="project-row__stack">HTML, CSS, JavaScript</p>
-                        </div>
-                        <div class="project-row__links"><a class="project-link" href="https://github.com/Xcelsama/Web-Timer" target="_blank" rel="noopener noreferrer" aria-label="Timer on GitHub (opens in a new tab)">GitHub</a></div>
-                    </li>
-                    <li class="project-row">
-                        <h3 class="project-row__name">Flight Booking Display</h3>
-                        <div class="project-row__body">
-                            <p class="project-row__text">A mobile flight-booking screen built as internship work, in the style of Etihad Airways. Front end only, with no backend and no real bookings.</p>
-                            <p class="project-row__stack">Front end only</p>
-                        </div>
-                        <div class="project-row__links"><a class="project-link" href="https://github.com/Xcelsama/SACRET" target="_blank" rel="noopener noreferrer" aria-label="Flight Booking Display on GitHub (opens in a new tab)">GitHub</a></div>
-                    </li>
-                </ul>
-
-            </div>
-        </section>
-    </main>
-
-    <footer class="site-footer">
-        <div class="container">
-            <p class="site-footer__text">Designed and built by Excel Amadi &copy; 2026</p>
+    <meta
+      name="description"
+      content="Explore Excel Amadi’s software projects, from Absolute Anatomy and AnyFile Viewer to business websites, team interfaces and open-source tools."
+    />
+    <meta name="theme-color" content="#090b11" />
+    <link rel="canonical" href="https://xcelsama.is-a.dev/projects.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://xcelsama.is-a.dev/projects.html" />
+    <meta property="og:title" content="Projects | Excel Amadi" />
+    <meta
+      property="og:description"
+      content="Explore Excel Amadi’s software projects, from Absolute Anatomy and AnyFile Viewer to business websites, team interfaces and open-source tools."
+    />
+    <meta property="og:image" content="https://xcelsama.is-a.dev/images/og.jpg" />
+    <meta
+      property="og:image:alt"
+      content="Excel Amadi, full-stack developer and visual designer in Port Harcourt, Nigeria"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="fonts/SpaceGrotesk_700Bold.woff" as="font" crossorigin />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script defer src="js/portfolio.js"></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <nav class="wrap nav" aria-label="Main">
+        <a class="logo" href="index.html" aria-label="Xcelsama home">
+          <svg width="36" height="36" viewBox="34 30 132 138" aria-hidden="true">
+            <path
+              d="M56 61 144 146M144 56 56 146"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="22"
+              stroke-linecap="round"
+            />
+            <circle cx="100" cy="52" r="12" fill="#5284ff" />
+          </svg>
+          Xcelsama
+        </a>
+        <div class="navlinks">
+          <a aria-current="page" href="projects.html">Projects</a>
+          <a href="creative.html">Creative</a>
+          <a href="index.html#about">About</a>
+          <a href="index.html#skills">Skills</a>
         </div>
+        <a class="contactlink" href="contact.html">
+          Get in touch
+          <svg
+            aria-hidden="true"
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M6 18 18 6M6 6h12v12" />
+          </svg>
+        </a>
+      </nav>
+    </header>
+    <main class="wrap" id="main">
+      <header class="pagehead">
+        <p class="kicker">Development</p>
+        <h1>Projects<span>.</span></h1>
+        <p class="lead">
+          I build web apps for students, creative teams and businesses. Here’s what each project does and the
+          part I worked on.
+        </p>
+      </header>
+      <article class="case" id="atlas">
+        <a href="https://3datlas.online/" aria-label="Visit Absolute Anatomy">
+          <div class="stage atlas">
+            <div class="rings"></div>
+            <div class="desktop">
+              <img
+                src="images/shots/atlas.webp"
+                alt="Absolute Anatomy home page and mobile view of the muscular system"
+                fetchpriority="high"
+              />
+            </div>
+            <div class="phone">
+              <img
+                src="images/shots/atlas-mobile.webp"
+                alt="Mobile atlas with the muscle layer visible"
+                fetchpriority="high"
+              />
+            </div>
+          </div>
+        </a>
+        <div>
+          <p class="kicker">Study tools</p>
+          <h2>Absolute Anatomy</h2>
+          <p>
+            I wanted to go from locating a structure to testing myself on it without switching apps. I built a
+            free atlas where students can rotate the body, select a structure and follow up with articles,
+            quizzes and flashcards.
+          </p>
+          <p>
+            The web app keeps study progress in the browser so students can start without an account. I also
+            made the atlas available on Android.
+          </p>
+          <p class="stack">Next.js · TypeScript · Three.js</p>
+          <div class="links">
+            <a class="btn primary" href="https://3datlas.online/">
+              Visit site
+              <svg
+                aria-hidden="true"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M6 18 18 6M6 6h12v12" />
+              </svg>
+            </a>
+            <a class="textlink" href="https://github.com/Xcelsama/Absolute_Anatomy">
+              GitHub
+              <svg
+                aria-hidden="true"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M6 18 18 6M6 6h12v12" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </article>
+      <article class="case" id="open">
+        <a href="https://any-file-opener-ten.vercel.app/" aria-label="Visit AnyFile Viewer">
+          <div class="stage open">
+            <div class="rings"></div>
+            <div class="desktop">
+              <img
+                src="images/shots/open.webp"
+                alt="AnyFile Viewer displaying my Oahu landscape edit"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </a>
+        <div>
+          <p class="kicker">File tools</p>
+          <h2>AnyFile Viewer</h2>
+          <p>
+            I built a viewer that opens files directly on the device. Readers can preview documents and media,
+            edit text and code, or inspect unfamiliar formats in a hex view.
+          </p>
+          <p>
+            The file stays on the device. The same viewer runs on the web, as an installable PWA and as an
+            Android app.
+          </p>
+          <p class="stack">Next.js · CodeMirror · Capacitor</p>
+          <div class="links">
+            <a class="btn primary" href="https://any-file-opener-ten.vercel.app/">
+              Visit site
+              <svg
+                aria-hidden="true"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M6 18 18 6M6 6h12v12" />
+              </svg>
+            </a>
+            <a class="textlink" href="https://github.com/Xcelsama/Any-file-opener">
+              GitHub
+              <svg
+                aria-hidden="true"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M6 18 18 6M6 6h12v12" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </article>
+      <article class="case" id="ckf">
+        <a href="https://ckf-farina-swallow.vercel.app/" aria-label="Visit Chitu-Ka Foods">
+          <div class="stage ckf">
+            <div class="rings"></div>
+            <div class="desktop">
+              <img
+                src="images/shots/ckf.webp"
+                alt="Chitu-Ka Foods storefront with a pack of Farina Swallow"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </a>
+        <div>
+          <p class="kicker">Client work</p>
+          <h2>Chitu-Ka Foods</h2>
+          <p>
+            I rebuilt the website for a Nigerian food brand. Customers can compare Farina Swallow pack sizes,
+            look up preparation instructions and start an order on WhatsApp.
+          </p>
+          <p>
+            I also designed the pack layouts in Canva. The product name and net weight stay easy to spot
+            across the different sizes.
+          </p>
+          <p class="stack">Next.js · WhatsApp · Canva</p>
+          <div class="links">
+            <a class="btn primary" href="https://ckf-farina-swallow.vercel.app/">
+              Visit site
+              <svg
+                aria-hidden="true"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M6 18 18 6M6 6h12v12" />
+              </svg>
+            </a>
+            <a class="textlink" href="work/farina.html">
+              See packaging
+              <svg
+                aria-hidden="true"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14m-6-6 6 6-6 6" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </article>
+      <section class="block" id="catalogue">
+        <div class="secthead">
+          <h2>More projects</h2>
+          <a class="textlink" href="https://github.com/Xcelsama?tab=repositories">
+            GitHub repositories
+            <svg
+              aria-hidden="true"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M6 18 18 6M6 6h12v12" />
+            </svg>
+          </a>
+        </div>
+        <div class="filters" aria-label="Filter projects" role="group" hidden>
+          <button type="button" aria-pressed="true">All</button>
+          <button type="button" aria-pressed="false">Study tools</button>
+          <button type="button" aria-pressed="false">Client &amp; team</button>
+          <button type="button" aria-pressed="false">File tools</button>
+          <button type="button" aria-pressed="false">Media</button>
+          <button type="button" aria-pressed="false">Dev tools</button>
+          <button type="button" aria-pressed="false">Experiments</button>
+        </div>
+        <p class="sr" role="status" id="results"></p>
+        <div class="grid projectgrid">
+          <article id="gallery" data-group="Media" class="project">
+            <p class="meta">Media</p>
+            <h3>Excel’s Gallery</h3>
+            <p>
+              A Lightroom portfolio with draggable before-and-after views. I built a private publishing studio
+              and used Supabase policies to separate public viewing from editing.
+            </p>
+            <p class="stack">Next.js · Supabase · PostgreSQL</p>
+            <div class="links">
+              <a class="textlink" href="https://excels-gallery.vercel.app/gallery">
+                Live site
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+              <a class="textlink" href="https://github.com/Xcelsama/excels-gallery">
+                GitHub
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="mypai" data-group="Study tools" class="project">
+            <p class="meta">Study tools</p>
+            <h3>mypai</h3>
+            <p>
+              A self-hosted WhatsApp study assistant. Students can set class reminders, practise with
+              spaced-repetition flashcards and ask an AI tutor for explanations in the same chat.
+            </p>
+            <p class="stack">Node.js · Baileys</p>
+            <div class="links">
+              <a class="textlink" href="https://mypai-web.vercel.app/">
+                Live site
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+              <a class="textlink" href="https://github.com/Xcelsama/mypai-public">
+                GitHub
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="nexora" data-group="Client &amp; team" class="project">
+            <p class="meta">Client &amp; team</p>
+            <h3>Nexora</h3>
+            <p>
+              I led frontend work on a booking platform, building the shared design system and the discovery
+              interface. The interface pairs search with an itinerary so customers can plan several bookings
+              together.
+            </p>
+            <p class="stack">TanStack Start · Vite · Supabase</p>
+            <div class="links">
+              <a class="textlink" href="https://github.com/Xcelsama/NEXORA-UI-UX">
+                UI prototype
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+              <a class="textlink" href="creative.html#interface">
+                View interface
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14m-6-6 6 6-6 6" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="registry" data-group="Client &amp; team" class="project">
+            <p class="meta">Client &amp; team</p>
+            <h3>Salvation Ministries Registry</h3>
+            <p>
+              I built a private registry for the church team to manage attendance and follow up with
+              first-time visitors. Role-based access, activity logs, filters and CSV exports support the
+              team’s weekly work.
+            </p>
+            <p class="stack">Supabase · JavaScript · Private system</p>
+            <div class="links"></div>
+          </article>
+          <article id="stitchly" data-group="Client &amp; team" class="project">
+            <p class="meta">Client &amp; team</p>
+            <h3>Stitchly</h3>
+            <p>
+              On a three-person frontend team at Code the Earth, I worked on the resources, layers and
+              properties panels for a clothing editor, plus the export flow for PDF, PNG and SVG.
+            </p>
+            <p class="stack">React · Next.js · TypeScript · Tailwind CSS</p>
+            <div class="links"></div>
+          </article>
+          <article id="mirror" data-group="Study tools" class="project">
+            <p class="meta">Study tools</p>
+            <h3>X-Ray Mirror</h3>
+            <p>
+              A webcam experiment that tracks the face, upper body and hands, then overlays a 3D anatomy model
+              as you move. The browser processes the video locally. The overlay is for teaching and uses a
+              reference model.
+            </p>
+            <p class="stack">3D graphics · Motion tracking</p>
+            <div class="links">
+              <a class="textlink" href="https://github.com/Xcelsama/Absolute-Anatomy-extension">
+                GitHub
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="notebook" data-group="Study tools" class="project">
+            <p class="meta">Study tools</p>
+            <h3>Anatomy Notebook</h3>
+            <p>
+              I needed a way to keep lecture notes, diagrams and saved study conversations together. I
+              organised them into nested topics that I can review on my phone offline.
+            </p>
+            <p class="stack">Offline web app · Markdown</p>
+            <div class="links">
+              <a class="textlink" href="https://github.com/Xcelsama/med-notes">
+                GitHub
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="vital" data-group="Study tools" class="project">
+            <p class="meta">Study tools</p>
+            <h3>Vital Lab</h3>
+            <p>
+              An educational desktop prototype that animates a heart and lungs using estimated pulse and
+              breathing rates. I built it for the Presage SmartSpectra SDK challenge.
+            </p>
+            <p class="stack">Electron · SmartSpectra SDK</p>
+            <div class="links">
+              <a class="textlink" href="https://github.com/Xcelsama/vital-lab">
+                GitHub
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="compress" data-group="File tools" class="project">
+            <p class="meta">File tools</p>
+            <h3>AnyFile Compressor</h3>
+            <p>
+              Compress images and documents or convert audio and video locally. The browser loads the heavier
+              media codecs when a file needs them.
+            </p>
+            <p class="stack">Next.js · WebAssembly · FFmpeg</p>
+            <div class="links">
+              <a class="textlink" href="https://github.com/Xcelsama/anyfile-compressor">
+                GitHub
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="ocr" data-group="File tools" class="project">
+            <p class="meta">File tools</p>
+            <h3>Lens OCR</h3>
+            <p>
+              Extract text from up to 20 images in the browser and download the results as a single text file.
+            </p>
+            <p class="stack">Next.js · Tesseract.js</p>
+            <div class="links">
+              <a class="textlink" href="https://github.com/Xcelsama/lens-ocr">
+                GitHub
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="dock" data-group="File tools" class="project">
+            <p class="meta">File tools</p>
+            <h3>Dock</h3>
+            <p>
+              A clipboard for moving text and files between devices. Temporary items expire automatically.
+              Saving an item keeps it available for later.
+            </p>
+            <p class="stack">Next.js · Redis · Supabase</p>
+            <div class="links">
+              <a class="textlink" href="https://github.com/Xcelsama/dock">
+                GitHub
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="mp33eg" data-group="File tools" class="project">
+            <p class="meta">File tools</p>
+            <h3>mp33eg</h3>
+            <p>
+              I built a batch converter for moving iPhone footage into an Android editing workflow. It
+              converts up to 20 MOV clips to MP4 in the browser.
+            </p>
+            <p class="stack">FFmpeg.wasm · JavaScript</p>
+            <div class="links">
+              <a class="textlink" href="https://github.com/Xcelsama/mp33eg">
+                GitHub
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="drop" data-group="File tools" class="project">
+            <p class="meta">File tools</p>
+            <h3>Photo Drop</h3>
+            <p>
+              A link-based handoff for photographers and editors. Contributors can share original files
+              without the compression that messaging apps often apply.
+            </p>
+            <p class="stack">Next.js · Supabase</p>
+            <div class="links">
+              <a class="textlink" href="https://github.com/Xcelsama/photo-drop">
+                GitHub
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="vault" data-group="Media" class="project">
+            <p class="meta">Media</p>
+            <h3>SFX Vault</h3>
+            <p>
+              I built a search tool for my editing sessions. One search checks my own sound effects and
+              Freesound so I can preview clips before downloading them.
+            </p>
+            <p class="stack">Next.js · Freesound API · Private library</p>
+            <div class="links"></div>
+          </article>
+          <article id="vox" data-group="Media" class="project">
+            <p class="meta">Media</p>
+            <h3>Naija Vox</h3>
+            <p>
+              A browser speech studio for Nigerian voices and languages. It supports timed pauses, sound
+              effects and audio or subtitle exports.
+            </p>
+            <p class="stack">JavaScript · Web audio</p>
+            <div class="links">
+              <a class="textlink" href="https://naija-vox.vercel.app/">
+                Live site
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="papa" data-group="Media" class="project">
+            <p class="meta">Media</p>
+            <h3>Papa 64</h3>
+            <p>
+              A birthday tribute to Pastor David Ibiyeomie, told in chapters with a photo gallery and a
+              thank-you section that appears on schedule.
+            </p>
+            <p class="stack">HTML · CSS · JavaScript</p>
+            <div class="links">
+              <a class="textlink" href="https://papa-64.vercel.app/">
+                Live site
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="nexora-waitlist" data-group="Client &amp; team" class="project">
+            <p class="meta">Client &amp; team</p>
+            <h3>Nexora Waitlist</h3>
+            <p>
+              A sign-up page in the Nexora visual identity. It stores waitlist entries in Supabase and
+              includes a share card for WhatsApp.
+            </p>
+            <p class="stack">JavaScript · Supabase</p>
+            <div class="links">
+              <a class="textlink" href="https://nexora-waitlistt.vercel.app/">
+                Live site
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="messaging" data-group="Client &amp; team" class="project">
+            <p class="meta">Client &amp; team</p>
+            <h3>Chitu-Ka Messaging Panel</h3>
+            <p>
+              A local dashboard for customer communication. The operator reviews messages and starts each send
+              manually.
+            </p>
+            <p class="stack">Node.js · Express</p>
+            <div class="links">
+              <a class="textlink" href="https://github.com/Xcelsama/whatsapp-broadcast-panel">
+                GitHub
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="repo" data-group="Dev tools" class="project">
+            <p class="meta">Dev tools</p>
+            <h3>RepoStash</h3>
+            <p>
+              An experiment using a private GitHub repository as a small backend. A dashboard and typed client
+              support file uploads, validation, version history and restores.
+            </p>
+            <p class="stack">Node.js · GitHub API</p>
+            <div class="links">
+              <a class="textlink" href="https://github.com/Xcelsama/repostash">
+                GitHub
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="devtok" data-group="Dev tools" class="project">
+            <p class="meta">Dev tools</p>
+            <h3>DevTok</h3>
+            <p>
+              A feed of short frontend lessons with a daily reading list, saved posts and progress stored on
+              the device.
+            </p>
+            <p class="stack">Next.js · React · PWA</p>
+            <div class="links">
+              <a class="textlink" href="https://github.com/Xcelsama/devtok">
+                GitHub
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="notes" data-group="Dev tools" class="project">
+            <p class="meta">Dev tools</p>
+            <h3>Xcelsama Notes</h3>
+            <p>
+              A static library of coding guides, annotated examples and projects that beginners can work
+              through offline.
+            </p>
+            <p class="stack">Node.js · Static HTML</p>
+            <div class="links">
+              <a class="textlink" href="https://github.com/Xcelsama/xcelsama-notes">
+                GitHub
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="timer" data-group="Media" class="project">
+            <p class="meta">Media</p>
+            <h3>Web Timer</h3>
+            <p>
+              A fullscreen production countdown. The display changes colour when time runs out so the team can
+              see how far a segment has run over.
+            </p>
+            <p class="stack">HTML · CSS · JavaScript</p>
+            <div class="links">
+              <a class="textlink" href="https://github.com/Xcelsama/Web-Timer">
+                GitHub
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="relief" data-group="Experiments" class="project">
+            <p class="meta">Experiments</p>
+            <h3>Personal Relief</h3>
+            <p>
+              A mobile prototype that turns a quick list of thoughts into daily priorities and an evening
+              review. It stores tasks on the phone.
+            </p>
+            <p class="stack">Expo · React Native · AsyncStorage</p>
+            <div class="links">
+              <a class="textlink" href="https://github.com/Xcelsama/personal-relief-mobile">
+                GitHub
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="bug" data-group="Experiments" class="project">
+            <p class="meta">Experiments</p>
+            <h3>Bug Tackler</h3>
+            <p>
+              A hackathon experiment in AI-assisted debugging. Scripts help triage a bug and restore the
+              original files if a proposed fix fails its checks.
+            </p>
+            <p class="stack">Node.js · Test automation</p>
+            <div class="links">
+              <a class="textlink" href="https://github.com/Xcelsama/Bug-Tackler">
+                GitHub
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="novashop" data-group="Experiments" class="project">
+            <p class="meta">Experiments</p>
+            <h3>NovaShop</h3>
+            <p>
+              An e-commerce interface with category browsing, product collections, order navigation and a
+              wishlist.
+            </p>
+            <p class="stack">HTML · CSS · Storefront UI</p>
+            <div class="links">
+              <a class="textlink" href="https://github.com/Xcelsama/novashop">
+                GitHub
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="xpay" data-group="Experiments" class="project">
+            <p class="meta">Experiments</p>
+            <h3>Payment dashboard</h3>
+            <p>
+              A frontend study in arranging account balances, cards and transfer actions on a compact screen.
+            </p>
+            <p class="stack">HTML · CSS · Mobile UI</p>
+            <div class="links">
+              <a class="textlink" href="https://github.com/Xcelsama/UI-01">
+                GitHub
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="quill" data-group="Experiments" class="project">
+            <p class="meta">Experiments</p>
+            <h3>Quill</h3>
+            <p>A landing page for a digital bullet journal, with product features and sign-up navigation.</p>
+            <p class="stack">HTML · CSS</p>
+            <div class="links">
+              <a class="textlink" href="https://github.com/Xcelsama/Quill-Project">
+                GitHub
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="todo" data-group="Experiments" class="project">
+            <p class="meta">Experiments</p>
+            <h3>CodeOrbit Tasks</h3>
+            <p>
+              A JavaScript to-do app I built during my CodeOrbit internship. Users can edit tasks and keep
+              them across page reloads.
+            </p>
+            <p class="stack">JavaScript · localStorage</p>
+            <div class="links">
+              <a class="textlink" href="https://github.com/Xcelsama/CodeOrbit_ToDoApp">
+                GitHub
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="flight" data-group="Experiments" class="project">
+            <p class="meta">Experiments</p>
+            <h3>Flight booking interface</h3>
+            <p>
+              A mobile booking screen study for an internship exercise. I focused on layout, navigation and
+              visual hierarchy.
+            </p>
+            <p class="stack">HTML · CSS · UI concept</p>
+            <div class="links"></div>
+          </article>
+        </div>
+      </section>
+      <section class="cta" id="contact">
+        <div>
+          <p class="kicker">Contact</p>
+          <h2>Let’s work together<span>.</span></h2>
+        </div>
+        <div>
+          <p>I’m open to remote development roles, internships and freelance projects.</p>
+          <div class="links">
+            <a class="btn primary" href="mailto:ms.excel.amadi@gmail.com">
+              Email me
+              <svg
+                aria-hidden="true"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M6 18 18 6M6 6h12v12" />
+              </svg>
+            </a>
+            <a class="textlink" href="contact.html">
+              More ways to connect
+              <svg
+                aria-hidden="true"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14m-6-6 6 6-6 6" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap foot">
+      <a class="logo" href="index.html" aria-label="Excel Amadi home">
+        <svg width="36" height="36" viewBox="34 30 132 138" aria-hidden="true">
+          <path
+            d="M56 61 144 146M144 56 56 146"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="22"
+            stroke-linecap="round"
+          />
+          <circle cx="100" cy="52" r="12" fill="#5284ff" />
+        </svg>
+        Excel Amadi
+      </a>
+      <div class="links">
+        <a class="textlink" href="https://github.com/Xcelsama">
+          GitHub
+          <svg
+            aria-hidden="true"
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M6 18 18 6M6 6h12v12" />
+          </svg>
+        </a>
+        <a class="textlink" href="https://www.linkedin.com/in/excel-hephzibah-amadi-5733b4298">
+          LinkedIn
+          <svg
+            aria-hidden="true"
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M6 18 18 6M6 6h12v12" />
+          </svg>
+        </a>
+        <a class="textlink" href="https://instagram.com/xcel_sama">
+          Instagram
+          <svg
+            aria-hidden="true"
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M6 18 18 6M6 6h12v12" />
+          </svg>
+        </a>
+      </div>
+      <a href="#top">Back to top ↑</a>
     </footer>
-
-</body>
+  </body>
 </html>
