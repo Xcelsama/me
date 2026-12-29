@@ -1,265 +1,627 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Design and creative work by Excel Amadi: posters and flyers, a photo gallery, one to three minute videos for TikTok, AI prompting and live production, plus the tools he built to support them.">
-    <meta name="theme-color" content="#07090f">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Creative | Excel Amadi">
-    <meta property="og:description" content="Design and creative work by Excel Amadi: posters and flyers, a photo gallery, one to three minute videos for TikTok, AI prompting and live production, plus the tools he built to support them.">
-    <meta property="og:url" content="https://xcelsama.is-a.dev/creative.html">
-    <meta property="og:image" content="https://xcelsama.is-a.dev/images/og.jpg">
-    <meta property="og:image:alt" content="Excel Amadi, graphic designer and full-stack developer">
-    <meta name="twitter:card" content="summary_large_image">
-    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
-    <title>Creative | Excel Amadi</title>
-</head>
-<body>
-
-    <!-- Loading screen: the X draws itself, then js/loader.js fades it out -->
-    <div id="loader" role="status" aria-label="Loading">
-        <svg class="loader__mark" viewBox="0 0 200 200" aria-hidden="true">
-            <path class="loader__bar loader__bar--a" pathLength="1" d="M56 61 L144 146"/>
-            <path class="loader__cut" pathLength="1" d="M144 56 L56 146"/>
-            <path class="loader__bar loader__bar--b" pathLength="1" d="M144 56 L56 146"/>
-            <circle class="loader__dot" cx="100" cy="52" r="11"/>
-        </svg>
-    </div>
-    <noscript><style>#loader{display:none}</style></noscript>
-    <script src="js/loader.js"></script>
-
-    <a class="skip-link" href="#main">Skip to content</a>
-
-    <header class="site-header">
-        <nav class="site-nav" aria-label="Main navigation">
-            <a class="site-nav__logo" href="index.html" aria-label="Home">
-    <svg viewBox="0 0 200 200" width="32" height="32" aria-hidden="true">
-        <path d="M56 61 L144 146" fill="none" stroke="currentColor" stroke-width="21" stroke-linecap="round"/>
-        <path d="M144 56 L56 146" fill="none" stroke="var(--bg)" stroke-width="30" stroke-linecap="round"/>
-        <path d="M144 56 L56 146" fill="none" stroke="currentColor" stroke-width="21" stroke-linecap="round"/>
-        <circle cx="100" cy="52" r="11" fill="currentColor"/>
-    </svg>
-</a>
-            <ul class="site-nav__list">
-                <li><a href="index.html#about">About</a></li>
-                <li><a href="index.html#skills">Skills</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="creative.html" aria-current="page">Creative</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main id="main">
-        <section id="creative" class="panel">
-            <div class="container">
-                <p class="section-label">04. Creative</p>
-                <div class="panel__body">
-
-                    <h1 class="panel__title">Creative Work</h1>
-                    <p class="panel__text">
-                        I design as well as build. I make posters and flyers, edit photos and
-                        publish them in a gallery of my own, shoot and cut videos of one to three minutes for
-                        TikTok, prompt AI for images and video, and run live production for a
-                        church media team. This page covers what that includes and the tools
-                        I’ve built to support it.
-                    </p>
-
-                    <h2 class="panel__subtitle panel__subtitle--first">What I do</h2>
-                    <ul class="entries">
-                        <li class="entry">
-                            <h3 class="entry__name">Graphic design</h3>
-                            <div class="entry__body">
-                                <p class="entry__text">Typography, layout, colour and branding for posters, flyers, social media graphics and presentations, prepared as print-ready and digital files. Work for church events and for ASSON, the student association I handle media for.</p>
-                                <p class="entry__meta">Photoshop, Canva, brand identity, print-ready files</p>
-                            </div>
-                        </li>
-                        <li class="entry">
-                            <h3 class="entry__name">Photo editing</h3>
-                            <div class="entry__body">
-                                <p class="entry__text">Photo editing, retouching and colour grading, from exposure and light to a clean final look, published with before-and-after views.</p>
-                                <p class="entry__meta">Lightroom, PicsArt</p>
-                                <div class="entry__links">
-                                    <a class="project-link" href="https://excels-gallery.vercel.app/gallery" target="_blank" rel="noopener noreferrer" aria-label="Excel’s Gallery live site, opens in a new tab">Open the gallery</a>
-                                </div>
-                            </div>
-                        </li>
-                        <li class="entry">
-                            <h3 class="entry__name">Video and content</h3>
-                            <div class="entry__body">
-                                <p class="entry__text">Shooting and editing short-form video of one to three minutes with captions, motion text, music and pacing, for TikTok and other social platforms.</p>
-                                <p class="entry__meta">CapCut</p>
-                                <div class="entry__links">
-                                    <a class="project-link" href="https://www.tiktok.com/@xcel_sama" target="_blank" rel="noopener noreferrer" aria-label="TikTok, opens in a new tab">Watch on TikTok</a>
-                                </div>
-                            </div>
-                        </li>
-                        
-                        <li class="entry">
-                            <h3 class="entry__name">AI prompting</h3>
-                            <div class="entry__body">
-                                <p class="entry__text">Prompting AI for images and video, including consistent characters, and for building software faster.</p>
-                                <p class="entry__meta">AI image generation, AI video generation</p>
-                            </div>
-                        </li>
-                        <li class="entry">
-                            <h3 class="entry__name">Live production</h3>
-                            <div class="entry__body">
-                                <p class="entry__text">Running live video for church services and events.</p>
-                                <p class="entry__meta">vMix, OBS</p>
-                            </div>
-                        </li>
-                    </ul>
-
-                    <h2 class="panel__subtitle">Selected pieces</h2>
-                    <p class="panel__text">Each card shows the whole picture. Open one for the details.</p>
-                    <!-- PIECE CARDS: each card shows the whole picture, then a short note. It opens its details page in work/, and that page links to the post in Excel’s Gallery. -->
-                    <ul class="piece-grid">
-                        <li>
-                            <a class="piece" href="work/asson-poster.html" aria-label="Poster design, ASSON, open the details page">
-                                <span class="piece__frame"><img src="images/asson-poster.jpg" alt="Official poster for the Chief Councilor of ASSON, Uniport chapter, with maroon and gold name banner" loading="lazy"></span>
-                                <span class="piece__body">
-                                    <span class="piece__tag">Poster</span>
-                                    <span class="piece__title">Poster design, ASSON</span>
-                                    <span class="piece__text">Official poster for the Chief Councilor of ASSON, UNIPORT chapter.</span>
-                                    <span class="piece__more">View details</span>
-                                </span>
-                            </a>
-                        </li>
-                        <li>
-                            <a class="piece" href="work/haze-cleared.html" aria-label="Haze cleared, Lightroom, open the details page">
-                                <span class="piece__frame"><img src="https://excels-gallery.vercel.app/_next/image?url=https%3A%2F%2Fasnfihnnqytxftcpuxpy.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fgallery%2F199a13b7-38bc-43cb-aa26-86dd73b9faf6%2Fafter-1791028478720.jpg&amp;w=640&amp;q=90" alt="Bombay High Court and palms after editing, with a deeper sky and richer greens" loading="lazy"></span>
-                                <span class="piece__body">
-                                    <span class="piece__tag">Photo edit</span>
-                                    <span class="piece__title">Haze cleared, Lightroom</span>
-                                    <span class="piece__text">Bombay High Court and palms, edited for a deeper sky and richer greens.</span>
-                                    <span class="piece__more">View details</span>
-                                </span>
-                            </a>
-                        </li>
-                        <li>
-                            <a class="piece" href="work/landscape-edit.html" aria-label="Landscape edit, open the details page">
-                                <span class="piece__frame"><img src="https://excels-gallery.vercel.app/_next/image?url=https%3A%2F%2Fasnfihnnqytxftcpuxpy.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fgallery%2Fc724e4cf-a90c-4d43-ba7b-db2dd62a5c21%2Fafter-1790816903959.jpg&amp;w=640&amp;q=90" alt="Oahu beach landscape after editing" loading="lazy"></span>
-                                <span class="piece__body">
-                                    <span class="piece__tag">Photo edit</span>
-                                    <span class="piece__title">Landscape edit</span>
-                                    <span class="piece__text">An Oahu beach landscape after editing.</span>
-                                    <span class="piece__more">View details</span>
-                                </span>
-                            </a>
-                        </li>
-                        <li>
-                            <a class="piece" href="work/teal-and-orange.html" aria-label="Cinematic teal and orange, open the details page">
-                                <span class="piece__frame"><img src="https://excels-gallery.vercel.app/_next/image?url=https%3A%2F%2Fasnfihnnqytxftcpuxpy.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fgallery%2Fe6c88bb8-afa4-473f-9be9-7862e0ef3f5f%2Fafter-1790437825547.jpg&amp;w=640&amp;q=90" alt="Portrait given a cinematic teal and orange grade" loading="lazy"></span>
-                                <span class="piece__body">
-                                    <span class="piece__tag">Colour grade</span>
-                                    <span class="piece__title">Cinematic teal and orange</span>
-                                    <span class="piece__text">A portrait given a cinematic teal and orange colour grade.</span>
-                                    <span class="piece__more">View details</span>
-                                </span>
-                            </a>
-                        </li>
-                    </ul>
-                    <div class="btn-row">
-                        <a class="btn" href="https://excels-gallery.vercel.app/gallery" target="_blank" rel="noopener noreferrer" aria-label="Open the full gallery, opens in a new tab">Open the full gallery</a>
-                    </div>
-
-                    <h2 class="panel__subtitle">Interface design</h2>
-                    <div class="work-grid">
-                        <figure class="work-item">
-                            <a href="https://nexora-expanded-version.ogundejiemmanuel18.workers.dev/" target="_blank" rel="noopener noreferrer" aria-label="Nexora home page, opens the live site in a new tab">
-                                <img src="images/shots/nexora.jpg" alt="Nexora home page: a search bar, the headline “Premium experiences. One itinerary. One checkout.” and an example itinerary with three bookings" width="1280" height="720" loading="lazy">
-                            </a>
-                            <figcaption>Nexora home page. A team project: I lead the frontend and built its design system.</figcaption>
-                        </figure>
-                    </div>
-
-                    <h2 class="panel__subtitle">Tools I built for my creative work</h2>
-                    <ul class="entries">
-                        <li class="entry">
-                            <h3 class="entry__name">Photo Drop</h3>
-                            <div class="entry__body">
-                                <p class="entry__text">Share full-quality photos by link, so WhatsApp compression never ruins an edit.</p>
-                                <div class="entry__links">
-                                    <a class="project-link" href="https://github.com/Xcelsama/photo-drop" target="_blank" rel="noopener noreferrer" aria-label="Photo Drop on GitHub, opens in a new tab">GitHub</a>
-                                </div>
-                            </div>
-                        </li>
-                        <li class="entry">
-                            <h3 class="entry__name">Excel’s Gallery</h3>
-                            <div class="entry__body">
-                                <p class="entry__text">A before-and-after gallery for my Lightroom edits, with a private admin studio.</p>
-                                <div class="entry__links">
-                                    <a class="project-link" href="https://github.com/Xcelsama/excels-gallery" target="_blank" rel="noopener noreferrer" aria-label="Excel’s Gallery on GitHub, opens in a new tab">GitHub</a>
-                                    <a class="project-link" href="https://excels-gallery.vercel.app/gallery" target="_blank" rel="noopener noreferrer" aria-label="Excel’s Gallery live site, opens in a new tab">Open the gallery</a>
-                                </div>
-                            </div>
-                        </li>
-                        <li class="entry">
-                            <h3 class="entry__name">AnyFile Compressor</h3>
-                            <div class="entry__body">
-                                <p class="entry__text">Shrinks images, PDFs, audio and video without uploading anything.</p>
-                                <div class="entry__links">
-                                    <a class="project-link" href="https://github.com/Xcelsama/anyfile-compressor" target="_blank" rel="noopener noreferrer" aria-label="AnyFile Compressor on GitHub, opens in a new tab">GitHub</a>
-                                </div>
-                            </div>
-                        </li>
-                        <li class="entry">
-                            <h3 class="entry__name">Timer</h3>
-                            <div class="entry__body">
-                                <p class="entry__text">A simple fullscreen countdown timer that runs into overtime.</p>
-                                <div class="entry__links">
-                                    <a class="project-link" href="https://github.com/Xcelsama/Web-Timer" target="_blank" rel="noopener noreferrer" aria-label="Timer on GitHub, opens in a new tab">GitHub</a>
-                                </div>
-                            </div>
-                        </li>
-                    </ul>
-
-                    <h2 class="panel__subtitle">Where I use it</h2>
-                    <ul class="entries">
-                        <li class="entry">
-                            <h3 class="entry__name">Head of Media and Publicity</h3>
-                            <div class="entry__body">
-                                <p class="entry__text">ASSON, University of Port Harcourt chapter: media and publicity for the Legislative section.</p>
-                            </div>
-                        </li>
-                        <li class="entry">
-                            <h3 class="entry__name">Media team member</h3>
-                            <div class="entry__body">
-                                <p class="entry__text">Salvation Ministries: live production, posters, flyers and mobile edits.</p>
-                            </div>
-                        </li>
-                        <li class="entry">
-                            <h3 class="entry__name">Tech-X</h3>
-                            <div class="entry__body">
-                                <p class="entry__text">Planning and producing the content for a WhatsApp channel with 4,000+ followers.</p>
-                                <div class="entry__links">
-                                    <a class="project-link" href="https://whatsapp.com/channel/0029Va9wmuz8F2pGIURwmo0m" target="_blank" rel="noopener noreferrer" aria-label="Tech-X on WhatsApp, opens in a new tab">Visit Tech-X</a>
-                                </div>
-                            </div>
-                        </li>
-                    </ul>
-
-                    <div class="btn-row">
-                        <a class="btn" href="projects.html">See my projects</a>
-                        <a class="btn" href="contact.html">Get in touch</a>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="site-footer">
-        <div class="container">
-            <p class="site-footer__text">Designed and built by Excel Amadi &copy; 2026</p>
+<!doctype html>
+<html lang="en-NG">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Creative work | Excel Amadi</title>
+    <meta
+      name="description"
+      content="Packaging for Chitu-Ka Foods, ASSON campaign designs, Lightroom comparisons and event editing by Excel Amadi."
+    />
+    <meta name="theme-color" content="#090b11" />
+    <link rel="canonical" href="https://xcelsama.is-a.dev/creative.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://xcelsama.is-a.dev/creative.html" />
+    <meta property="og:title" content="Creative work | Excel Amadi" />
+    <meta
+      property="og:description"
+      content="Packaging for Chitu-Ka Foods, ASSON campaign designs, Lightroom comparisons and event editing by Excel Amadi."
+    />
+    <meta property="og:image" content="https://xcelsama.is-a.dev/images/og.jpg" />
+    <meta
+      property="og:image:alt"
+      content="Excel Amadi, full-stack developer and visual designer in Port Harcourt, Nigeria"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="fonts/SpaceGrotesk_700Bold.woff" as="font" crossorigin />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script defer src="js/portfolio.js"></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <nav class="wrap nav" aria-label="Main">
+        <a class="logo" href="index.html" aria-label="Xcelsama home">
+          <svg width="36" height="36" viewBox="34 30 132 138" aria-hidden="true">
+            <path
+              d="M56 61 144 146M144 56 56 146"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="22"
+              stroke-linecap="round"
+            />
+            <circle cx="100" cy="52" r="12" fill="#5284ff" />
+          </svg>
+          Xcelsama
+        </a>
+        <div class="navlinks">
+          <a href="projects.html">Projects</a>
+          <a aria-current="page" href="creative.html">Creative</a>
+          <a href="index.html#about">About</a>
+          <a href="index.html#skills">Skills</a>
         </div>
+        <a class="contactlink" href="contact.html">
+          Get in touch
+          <svg
+            aria-hidden="true"
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M6 18 18 6M6 6h12v12" />
+          </svg>
+        </a>
+      </nav>
+    </header>
+    <main class="wrap" id="main">
+      <header class="pagehead">
+        <p class="kicker">Design &amp; media</p>
+        <h1>Creative work<span>.</span></h1>
+        <p class="lead">
+          I design packaging and publicity graphics, edit photos and cut short films for events. Some of these
+          projects also led me to build tools for other editors.
+        </p>
+      </header>
+      <section class="block" id="design">
+        <div class="secthead"><h2>Graphic design</h2></div>
+        <div class="grid artgrid">
+          <a class="preview" href="work/farina.html">
+            <div class="art farina">
+              <img src="images/canva/farina-500g.webp" alt="" loading="lazy" />
+              <img
+                src="images/canva/farina-1kg.webp"
+                alt="The 1 kg Farina Swallow packaging design in red and pink"
+                loading="lazy"
+              />
+            </div>
+            <p class="meta">Packaging</p>
+            <h3>
+              Farina Swallow
+              <svg
+                aria-hidden="true"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14m-6-6 6 6-6 6" />
+              </svg>
+            </h3>
+          </a>
+          <a class="preview" href="work/asson-christmas.html">
+            <div class="art asson-christmas">
+              <img src="images/canva/burgundy.webp" alt="" loading="lazy" />
+              <img
+                src="images/canva/ivory.webp"
+                alt="ASSON Christmas greeting in ivory and gold with evergreen branches"
+                loading="lazy"
+              />
+            </div>
+            <p class="meta">Campaign graphics</p>
+            <h3>
+              Season’s greetings
+              <svg
+                aria-hidden="true"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14m-6-6 6 6-6 6" />
+              </svg>
+            </h3>
+          </a>
+          <a class="preview" href="work/outreach.html">
+            <div class="art outreach">
+              <img
+                src="images/canva/outreach.webp"
+                alt="Blue and gold Salvation Ministries outreach banner, July 2026"
+                loading="lazy"
+              />
+            </div>
+            <p class="meta">Event design</p>
+            <h3>
+              Salvation Ministries outreach
+              <svg
+                aria-hidden="true"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14m-6-6 6 6-6 6" />
+              </svg>
+            </h3>
+          </a>
+          <a class="preview" href="work/asson-poster.html">
+            <div class="art asson-poster">
+              <img
+                src="images/asson-poster.jpg"
+                alt="Official portrait poster for the ASSON UNIPORT Legislative Council"
+                loading="lazy"
+              />
+            </div>
+            <p class="meta">Poster design</p>
+            <h3>
+              Chief Councillor portrait
+              <svg
+                aria-hidden="true"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14m-6-6 6 6-6 6" />
+              </svg>
+            </h3>
+          </a>
+          <a class="preview" href="work/identity.html">
+            <div class="art identity">
+              <img
+                src="images/canva/identity.webp"
+                alt="Excel Hephzibah Amadi, software developer and anatomy student"
+                loading="lazy"
+              />
+            </div>
+            <p class="meta">Profile banner</p>
+            <h3>
+              Xcelsama
+              <svg
+                aria-hidden="true"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14m-6-6 6 6-6 6" />
+              </svg>
+            </h3>
+          </a>
+        </div>
+      </section>
+      <section class="block">
+        <div class="secthead">
+          <h2>Photo editing</h2>
+          <a class="textlink" href="https://excels-gallery.vercel.app/gallery">
+            Full gallery
+            <svg
+              aria-hidden="true"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M6 18 18 6M6 6h12v12" />
+            </svg>
+          </a>
+        </div>
+        <p class="subtitle">Open an edit to compare it with the original photograph.</p>
+        <div class="grid artgrid">
+          <a class="preview" href="work/landscape-edit.html">
+            <div class="art landscape-edit">
+              <img
+                src="images/edits/landscape-edit.webp"
+                alt="Turquoise water and green coastline at Oahu Beach"
+                loading="lazy"
+              />
+            </div>
+            <p class="meta">Landscape edit</p>
+            <h3>
+              Oahu Beach
+              <svg
+                aria-hidden="true"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14m-6-6 6 6-6 6" />
+              </svg>
+            </h3>
+          </a>
+          <a class="preview" href="work/teal-and-orange.html">
+            <div class="art teal-and-orange">
+              <img
+                src="images/edits/teal-and-orange.webp"
+                alt="Portrait with deep teal shadows and warm highlights"
+                loading="lazy"
+              />
+            </div>
+            <p class="meta">Portrait grade</p>
+            <h3>
+              Teal and orange
+              <svg
+                aria-hidden="true"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14m-6-6 6 6-6 6" />
+              </svg>
+            </h3>
+          </a>
+          <a class="preview" href="work/haze-cleared.html">
+            <div class="art haze-cleared">
+              <img
+                src="images/edits/haze-cleared.webp"
+                alt="Bombay High Court framed by palms and a blue sky"
+                loading="lazy"
+              />
+            </div>
+            <p class="meta">Architecture edit</p>
+            <h3>
+              Through the haze
+              <svg
+                aria-hidden="true"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14m-6-6 6 6-6 6" />
+              </svg>
+            </h3>
+          </a>
+        </div>
+      </section>
+      <section class="split block" id="interface">
+        <div>
+          <p class="kicker">Interface design</p>
+          <h2>Nexora</h2>
+          <p>
+            I built shared styles and components for the frontend team. On the discovery page, the search
+            field and itinerary sit side by side so customers can see the cost of a day out as they plan it.
+          </p>
+          <a class="textlink" href="projects.html#nexora">
+            Project details
+            <svg
+              aria-hidden="true"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 12h14m-6-6 6 6-6 6" />
+            </svg>
+          </a>
+        </div>
+        <a href="images/shots/nexora.jpg" class="nexora">
+          <img
+            src="images/shots/nexora.jpg"
+            alt="Nexora homepage showing search and an example itinerary"
+            loading="lazy"
+          />
+        </a>
+      </section>
+      <section class="block split">
+        <div>
+          <p class="kicker">Behind the scenes</p>
+          <h2>Video &amp; live production</h2>
+          <p>
+            On the Salvation Ministries media team, I work on both the live service and the edit that follows.
+          </p>
+          <div class="links">
+            <a class="textlink" href="https://instagram.com/xcel_sama">
+              Instagram
+              <svg
+                aria-hidden="true"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M6 18 18 6M6 6h12v12" />
+              </svg>
+            </a>
+            <a class="textlink" href="https://www.tiktok.com/@xcel_sama">
+              TikTok
+              <svg
+                aria-hidden="true"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M6 18 18 6M6 6h12v12" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <article class="entry">
+            <h3>Glory Reign 2027</h3>
+            <div>
+              <p class="meta">Concept &amp; editing · CapCut</p>
+              <p>
+                For a short promotional edit, I opened with a search for how to start the new year. I cut from
+                the search results to black-and-white footage, using the speaker’s voice to carry the
+                sequence.
+              </p>
+            </div>
+          </article>
+          <article class="entry">
+            <h3>A Christmas Date</h3>
+            <div>
+              <p class="meta">Event editing · CapCut</p>
+              <p>
+                I worked with rehearsal footage, close-ups of the singers and wide shots of the congregation.
+                The edit follows the shift from soundcheck to worship.
+              </p>
+            </div>
+          </article>
+          <article class="entry">
+            <h3>Live services</h3>
+            <div>
+              <p class="meta">vMix · OBS</p>
+              <p>
+                I work with the team on live video, presentation graphics and scripture captions, checking
+                that the text stays legible over the camera feed.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="block">
+        <div class="secthead">
+          <h2>Tools for editors</h2>
+          <a class="textlink" href="projects.html">
+            All projects
+            <svg
+              aria-hidden="true"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 12h14m-6-6 6 6-6 6" />
+            </svg>
+          </a>
+        </div>
+        <div class="grid projectgrid">
+          <article id="mp33eg" data-group="File tools" class="project">
+            <p class="meta">File tools</p>
+            <h3>mp33eg</h3>
+            <p>
+              I built a batch converter for moving iPhone footage into an Android editing workflow. It
+              converts up to 20 MOV clips to MP4 in the browser.
+            </p>
+            <p class="stack">FFmpeg.wasm · JavaScript</p>
+            <div class="links">
+              <a class="textlink" href="https://github.com/Xcelsama/mp33eg">
+                GitHub
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="drop" data-group="File tools" class="project">
+            <p class="meta">File tools</p>
+            <h3>Photo Drop</h3>
+            <p>
+              A link-based handoff for photographers and editors. Contributors can share original files
+              without the compression that messaging apps often apply.
+            </p>
+            <p class="stack">Next.js · Supabase</p>
+            <div class="links">
+              <a class="textlink" href="https://github.com/Xcelsama/photo-drop">
+                GitHub
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 18 18 6M6 6h12v12" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article id="vault" data-group="Media" class="project">
+            <p class="meta">Media</p>
+            <h3>SFX Vault</h3>
+            <p>
+              I built a search tool for my editing sessions. One search checks my own sound effects and
+              Freesound so I can preview clips before downloading them.
+            </p>
+            <p class="stack">Next.js · Freesound API · Private library</p>
+            <div class="links"></div>
+          </article>
+        </div>
+      </section>
+      <section class="cta" id="contact">
+        <div>
+          <p class="kicker">Contact</p>
+          <h2>Let’s work together<span>.</span></h2>
+        </div>
+        <div>
+          <p>I’m open to remote development roles, internships and freelance projects.</p>
+          <div class="links">
+            <a class="btn primary" href="mailto:ms.excel.amadi@gmail.com">
+              Email me
+              <svg
+                aria-hidden="true"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M6 18 18 6M6 6h12v12" />
+              </svg>
+            </a>
+            <a class="textlink" href="contact.html">
+              More ways to connect
+              <svg
+                aria-hidden="true"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14m-6-6 6 6-6 6" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap foot">
+      <a class="logo" href="index.html" aria-label="Excel Amadi home">
+        <svg width="36" height="36" viewBox="34 30 132 138" aria-hidden="true">
+          <path
+            d="M56 61 144 146M144 56 56 146"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="22"
+            stroke-linecap="round"
+          />
+          <circle cx="100" cy="52" r="12" fill="#5284ff" />
+        </svg>
+        Excel Amadi
+      </a>
+      <div class="links">
+        <a class="textlink" href="https://github.com/Xcelsama">
+          GitHub
+          <svg
+            aria-hidden="true"
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M6 18 18 6M6 6h12v12" />
+          </svg>
+        </a>
+        <a class="textlink" href="https://www.linkedin.com/in/excel-hephzibah-amadi-5733b4298">
+          LinkedIn
+          <svg
+            aria-hidden="true"
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M6 18 18 6M6 6h12v12" />
+          </svg>
+        </a>
+        <a class="textlink" href="https://instagram.com/xcel_sama">
+          Instagram
+          <svg
+            aria-hidden="true"
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M6 18 18 6M6 6h12v12" />
+          </svg>
+        </a>
+      </div>
+      <a href="#top">Back to top ↑</a>
     </footer>
-
-</body>
+  </body>
 </html>
