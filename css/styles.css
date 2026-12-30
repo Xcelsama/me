@@ -365,6 +365,25 @@ button {
     radial-gradient(ellipse at 75% 10%, #6ba8ff 0, transparent 62%),
     linear-gradient(145deg, #254ec5 0%, #3d74fc 51%, #143888 100%);
 }
+.stage.grade img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 35%;
+}
+.stage.grade img + img {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(0 0 0 50%);
+}
+.stage.grade::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  inset-block: 0;
+  width: 2px;
+  background: white;
+}
 .stage.ckf {
   background: linear-gradient(125deg, #dc384a, #ffae8c);
 }
@@ -653,7 +672,6 @@ details .twocol {
   position: relative;
   aspect-ratio: 1.13;
 }
-.art.outreach,
 .art.identity,
 .art.asson-poster {
   display: grid;
@@ -666,7 +684,6 @@ details .twocol {
 .art.asson-poster {
   background: #273931;
 }
-.art.outreach img,
 .art.identity img,
 .art.asson-poster img {
   object-fit: contain;
@@ -1201,5 +1218,24 @@ figcaption {
   }
   .intro .profiles {
     gap: 12px;
+  }
+}
+
+@media (min-width: 801px) {
+  #design .artgrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  #design .artgrid .art {
+    aspect-ratio: 1.42;
+  }
+  #design .art.asson-poster img {
+    width: 57%;
+  }
+  #design .art.identity img {
+    width: 92%;
+  }
+  #design .art.farina img:first-child,
+  .stage.art.farina img:first-child {
+    left: 20%;
   }
 }
