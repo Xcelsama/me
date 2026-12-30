@@ -2,7 +2,7 @@
 
 [Portfolio](https://xcelsama.is-a.dev/) · [Projects](https://xcelsama.is-a.dev/projects.html) · [Creative work](https://xcelsama.is-a.dev/creative.html)
 
-I’m Excel Hephzibah Amadi, a full-stack developer and visual designer based in Port Harcourt, Nigeria. This site brings together software projects, graphic design, photo edits and my background in anatomy and media production.
+I’m Excel Hephzibah Amadi, a full-stack developer and creative based in Port Harcourt, Nigeria. I build web apps, design packaging and campaign graphics, edit photos and cut short videos. This portfolio also shows how my anatomy studies and creative work shape the software I build.
 
 ## Local preview
 
@@ -10,7 +10,7 @@ Open `index.html` directly, or run `python3 -m http.server 8000` in this folder 
 
 ## Editing
 
-- `index.html` contains the featured project viewer, selected projects, education, experience, training and skills.
+- `index.html` contains a carousel of software and creative projects, selected work, education, experience, training and skills.
 - `projects.html` contains three detailed projects and a filterable catalogue. Use a unique ID for each project and match its `data-group` to a filter button. A link such as `projects.html#atlas` goes directly to a project.
 - `creative.html` links to individual pages in `work/`. Use paired images with matching framing for Lightroom comparisons.
 - `contact.html` lists professional profiles. The CV link points to `files/Excel-Amadi-CV.pdf`.
